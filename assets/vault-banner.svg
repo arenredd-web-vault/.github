@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#08080c"/>
+      <stop offset="50%" stop-color="#11101d"/>
+      <stop offset="100%" stop-color="#0a090e"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="22%" cy="28%" r="42%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="78%" cy="68%" r="40%">
+      <stop offset="0%" stop-color="#f2bfa4" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#f2bfa4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="360" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2bfa4"/>
+      <stop offset="50%" stop-color="#e7b5ce"/>
+      <stop offset="100%" stop-color="#c7b8ff"/>
+    </linearGradient>
+    <linearGradient id="markGrad" x1="0" y1="0" x2="36" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f5b7a5"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#ffffff" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="240" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="240" rx="20" fill="url(#dots)"/>
+  <rect width="1200" height="240" rx="20" fill="url(#g1)"/>
+  <rect width="1200" height="240" rx="20" fill="url(#g2)"/>
+  <rect x="0.5" y="0.5" width="1199" height="239" rx="19.5" stroke="#ffffff" stroke-opacity="0.1"/>
+
+  <!-- Brand Wave Mark -->
+  <g transform="translate(576, 36)">
+    <path d="M2 24L9 5L17 19L24 5L32 19L40 5" stroke="url(#markGrad)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="600" y="128" text-anchor="middle" fill="#f5f5f7" font-family="Inter, Segoe UI, system-ui, -apple-system, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.5">
+    ARENRED <tspan fill="url(#titleGrad)">WEB VAULT</tspan>
+  </text>
+
+  <!-- Tagline -->
+  <text x="600" y="168" text-anchor="middle" fill="#a8a9b8" font-family="Inter, Segoe UI, system-ui, -apple-system, sans-serif" font-size="18" font-weight="400">
+    65 curated website templates, form UIs, 3D portfolios &amp; landing pages — live previewed &amp; ready to build.
+  </text>
+
+  <!-- Pill Tag -->
+  <rect x="498" y="190" width="204" height="28" rx="14" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.14"/>
+  <circle cx="516" cy="204" r="3.5" fill="#a78bfa">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="608" y="209" text-anchor="middle" fill="#e5e5ef" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="0.4">
+    vault.anandram.me
+  </text>
+</svg>
