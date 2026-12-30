@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/LIVE_LIBRARY-vault.anandram.me-a78bfa?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Library" />
   </a>
   <img src="https://img.shields.io/badge/Templates-136-f2bfa4?style=for-the-badge" alt="136 Templates" />
-  <img src="https://img.shields.io/badge/Repositories-76-818cf8?style=for-the-badge&logo=github&logoColor=white" alt="76 Repositories" />
+  <img src="https://img.shields.io/badge/Repositories-77-818cf8?style=for-the-badge&logo=github&logoColor=white" alt="77 Repositories" />
   <img src="https://img.shields.io/badge/Previews-Smooth_MP4-10b981?style=for-the-badge" alt="Smooth MP4 Previews" />
 </p>
 
