@@ -10,13 +10,13 @@
   <a href="https://vault.anandram.me">
     <img src="https://img.shields.io/badge/LIVE_LIBRARY-vault.anandram.me-a78bfa?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Library" />
   </a>
-  <img src="https://img.shields.io/badge/Templates-136-f2bfa4?style=for-the-badge" alt="136 Templates" />
+  <img src="https://img.shields.io/badge/Templates-138-f2bfa4?style=for-the-badge" alt="138 Templates" />
   <img src="https://img.shields.io/badge/Repositories-77-818cf8?style=for-the-badge&logo=github&logoColor=white" alt="77 Repositories" />
   <img src="https://img.shields.io/badge/Previews-Smooth_MP4-10b981?style=for-the-badge" alt="Smooth MP4 Previews" />
 </p>
 
 <p>
-  A curated collection of <strong>136 modern website templates</strong>, <strong>3D WebGL experiences</strong>, <strong>interactive form UIs</strong>, <strong>cybersecurity portfolios</strong>, and <strong>landing pages</strong> — recorded live and organized in one searchable vault.
+  A curated collection of <strong>138 modern website templates</strong>, <strong>3D WebGL experiences</strong>, <strong>interactive form UIs</strong>, <strong>cybersecurity portfolios</strong>, and <strong>landing pages</strong> — recorded live and organized in one searchable vault.
 </p>
 
 <p>
@@ -119,7 +119,7 @@
 
 ## How to Explore
 
-1. **Open** [vault.anandram.me](https://vault.anandram.me) to browse all 136 live-recorded previews.
+1. **Open** [vault.anandram.me](https://vault.anandram.me) to browse all 138 live-recorded previews.
 2. **Filter** by category chip (`Forms & UI`, `Landing Pages`, `3D & Interactive`, `Portfolios`, `Cybersecurity`, `Dashboards`, `Terminal & OS`, `Minimal`, `Scroll Animation`, `Games & Apps`, `Tutorials & Assets`).
 3. **Search instantly** by pressing `/` — match by name, category, theme, or stack.
 4. **Click any template** to jump straight to its source repository in `arenredd-web-vault`.
